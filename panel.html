@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>ChatDump</title>
+  <link rel="stylesheet" href="panel.css">
+</head>
+<body>
+  <div id="header">
+    <div id="logo">CD</div>
+    <span id="site-name">ChatDump</span>
+    <button id="scan-btn" disabled>Scan</button>
+  </div>
+  <div id="status-bar">
+    <div class="status-dot" id="dot"></div>
+    <span id="status-text">Checking page...</span>
+  </div>
+  <div id="tabs">
+    <div class="tab active" data-tab="md">Chat</div>
+    <div class="tab" data-tab="summary">Summary</div>
+    <div class="tab" data-tab="flow">Flow</div>
+    <div class="tab" data-tab="sessions">Sessions</div>
+    <div class="tab" data-tab="settings">Settings</div>
+  </div>
+  <div id="body"></div>
+
+  <script src="marked.min.js"></script>
+  <script src="panel.js"></script>
+</body>
+</html>
